@@ -1,0 +1,128 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #eef2f7;
+    color: #333;
+}
+.page-header {
+    text-align: center;
+    padding: 30px 20px 10px;
+    background: #0b4f71;
+    color: #fff;
+}
+.page-header h1 {
+    margin: 0;
+    font-size: 32px;
+}
+.page-header p {
+    margin: 8px auto 0;
+    max-width: 700px;
+    font-size: 16px;
+    opacity: 0.9;
+}
+.container {
+    width: 94%;
+    max-width: 1100px;
+    margin: 30px auto 60px;
+    display: grid;
+    grid-template-columns: 320px 1fr;
+    gap: 24px;
+}
+
+.form-card,
+.table-card {
+    background: #fff;
+    border-radius: 12px;
+    padding: 24px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+}
+.form-card h2,
+.table-card h2 {
+    margin-top: 0;
+    margin-bottom: 18px;
+    font-size: 22px;
+    color: #0b4f71;
+}
+label {
+    display: block;
+    margin-top: 18px;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+input {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+    transition: border-color 0.2s ease;
+}
+input:focus {
+    border-color: #0b4f71;
+}
+button {
+    width: 100%;
+    padding: 12px 16px;
+    margin-top: 20px;
+    background: #0b4f71;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+
+    cursor: pointer;
+    font-size: 16px;
+}
+button:hover {
+    background: #0a445d;
+}
+.students-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+.students-table th,
+.students-table td {
+    border: 1px solid #d6dce6;
+    padding: 20px 20px;
+    text-align: left;
+}
+.students-table th {
+    background: #f4f6fb;
+    color: #0b4f71;
+}
+.students-table tr:nth-child(even) {
+    background: #fbfcff;
+}
+.actions-cell {
+    white-space: nowrap;
+}
+.btn {
+    display: inline-block;
+    padding: 8px 12px;
+    border-radius: 6px;
+    text-decoration: none;
+    color: white;
+    background: #0b4f71;
+    margin-right: 8px;
+    font-size: 14px;
+}
+.btn:hover {
+    background: #0a445d;
+}
+.btn-danger {
+    background: #d63638;
+}
+.btn-danger:hover {
+    background: #a82a2d;
+}
+.empty-row {
+    text-align: center;
+    color: #65748b;
+    padding: 20px 0;
+}
+@media screen and (max-width: 100px) {
+    .container {
+        grid-template-columns: 1fr;
+    }
+}
